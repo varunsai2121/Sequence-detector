@@ -1,0 +1,29 @@
+[*]
+[*] GTKWave Save File for Moore 1011 Sequence Detector
+[*] Open in GTKWave: File > Read Save File
+[*]
+[dumpfile] "moore.vcd"
+[dumpfile_mtime] "Mon Aug 18 2026"
+[dumpfile_size] 0
+[savefile] "moore.gtkw"
+[timestart] 0
+[size] 1400 600
+[pos] -1 -1
+*-22.400000 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_moore.
+[sst_width] 250
+[signals_width] 230
+[sst_expanded] 1
+[sst_vpaned_height] 300
+@28
+tb_moore.clk
+@28
+tb_moore.rst_n
+@28
+tb_moore.data_in
+@22
+tb_moore.dut.state[2:0]
+@28
+tb_moore.detected
+[pattern_trace] 1
+[pattern_trace] 0
